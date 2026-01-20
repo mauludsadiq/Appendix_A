@@ -1,0 +1,8 @@
+[project]
+name = "appendix-a"
+version = "0.1.0"
+description = "Deterministic PDF/CSV extractor for econ research"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["appendix_a/tests"]
