@@ -1,0 +1,4307 @@
+{
+  "dataset": null,
+  "meta": {
+    "cfg": {
+      "axis_r2_accept": 0.985,
+      "caption_left_align_tol_pt": 18.0,
+      "caption_line_gap_tol_pt": 14.0,
+      "caption_min_chars": 10,
+      "chart_min_area_share_of_page": 0.03,
+      "cluster_dist_threshold_pt": 48.0,
+      "cluster_iou_threshold": 0.1,
+      "curve_min_length_pt": 60.0,
+      "dpi": 220,
+      "extraction_version": "appendix-a-pdf-0.2.0",
+      "footer_zone_share": 0.08,
+      "line_min_length_pt": 40.0,
+      "rect_min_area_pt2": 20.0
+    },
+    "created_utc": "2026-01-20T08:36:59Z",
+    "dpi": 220,
+    "extraction_version": "appendix-a-pdf-0.2.0",
+    "page_count": 457,
+    "pdf_file": "/Users/g.bogans/Downloads/hai_ai_index_report_2025.pdf",
+    "pdf_sha256": "eef7a13bf536a20dc29a95943c3202942fa00ed5d1030c06eabce9c31e9da07a"
+  },
+  "objects": [
+    {
+      "caption": "Figure 1.1.2 shows the proportion of computer science by venue type. In 2023, journals accounted for the largest publications in the OpenAlex corpus classified as AI-related. share of AI publications (41.8%), followed by conferences Figure 1.1.2 features the same data included in Figure 1.1.1 but (34.3%). Even though the total number of journal and inaproportionalform.TheshareofAIpublicationshasgrown conference publications has increased since 2013, the share significantly, almost doubling from 2013 to 2023. of AI publications in journals and conferences has steadily",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9910000000001,
+        "y0": 652.3095999999999,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.032,
+        "x1": 558.032,
+        "y0": 242.06899999999996,
+        "y1": 509.81899999999996
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 31,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "caption_percent"
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 79.73439400000001,
+          "anchor_y": 265.15603379999993,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 0.5253780311652677,
+        "b": -141.14708139237905,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8827186,
+          "anchor_y": 268.6581338,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.88271859999999,
+          "anchor_y": 458.9972687999998,
+          "raw": "100",
+          "unit_hint": null,
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.1.3 visualizes the total number of AI publications Number of AI publications in CS by venue type, 2013\u201323",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 294.75089999999994,
+        "y0": 540.3136,
+        "y1": 549.3136
+      },
+      "chart_bbox": {
+        "x0": 54.032,
+        "x1": 558.032,
+        "y0": 242.06899999999996,
+        "y1": 509.81899999999996
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0001",
+      "page_index": 31,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 79.73439400000001,
+          "anchor_y": 265.15603379999993,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 0.5253780311652677,
+        "b": -141.14708139237905,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8827186,
+          "anchor_y": 268.6581338,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.88271859999999,
+          "anchor_y": 458.9972687999998,
+          "raw": "100",
+          "unit_hint": null,
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.1.4 visualizes AI publications over time by region.3 oftotal AI publication citations attributed to work originating In 2023, East Asia and the Pacific led AI research output, from each region. As of 2023, AI publications from East Asia accounting for 34.5% of all AI publications, followed by and the Pacific accounted for the largest share of AI article Europe and Central Asia (18.2%) and North America (10.3%).4 citations at 37.1% (Figure 1.1.5). In 2017, citation shares from",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9910000000001,
+        "y0": 638.3105999999999,
+        "y1": 647.4435550000001
+      },
+      "chart_bbox": {
+        "x0": 54.032,
+        "x1": 558.032,
+        "y0": 242.06899999999996,
+        "y1": 509.81899999999996
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 32,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.1654190605436721,
+        "b": -43.51425356999319,
+        "r2": 0.9999999996807564
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8938904,
+          "anchor_y": 263.0547738,
+          "raw": "0%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.89389040000003,
+          "anchor_y": 414.1843971999999,
+          "raw": "25%",
+          "unit_hint": "%",
+          "value": 25.0
+        },
+        {
+          "anchor_x": 81.8938904,
+          "anchor_y": 444.4145243999999,
+          "raw": "30%",
+          "unit_hint": "%",
+          "value": 30.0
+        },
+        {
+          "anchor_x": 81.89389040000003,
+          "anchor_y": 474.6376473999999,
+          "raw": "35%",
+          "unit_hint": "%",
+          "value": 35.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.1.13 highlights the organizations that produced the Google led each year, but it tied with Tsinghua University in top 100 most-cited AI publications from 2021 to 2023. Some 2023, when both contributed eight publications to the top organizationsmayhaveemptybarsonthechartiftheylacked 100. In 2023, Carnegie Mellon University was the highest- atop 100 publication in a givenyear.Additionally, Figure 1.1.13 ranked U.S. academic institution. highlights only the top 10 institutions, though many others contribute significant research. Number of highly cited publications in top 100 by organization, 2021\u201323",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0054000000001,
+        "y0": 638.2995999999998,
+        "y1": 647.3176
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 269.779,
+        "y1": 537.529
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 41,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 366.03806549999996,
+          "anchor_y": 286.0490352999999,
+          "raw": "e lo",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 367.38209444999995,
+          "anchor_y": 291.2029372999999,
+          "raw": "n o",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 370.12438019999996,
+          "anchor_y": 288.94176989999994,
+          "raw": "c o f",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 394.7495277,
+          "anchor_y": 284.0248214999999,
+          "raw": "g",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 398.05542134999996,
+          "anchor_y": 282.2107336999999,
+          "raw": "y",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 73.3504492,
+          "anchor_y": 337.7661256,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 73.3504492,
+          "anchor_y": 353.3434664,
+          "raw": "2",
+          "unit_hint": null,
+          "value": 2.0
+        },
+        {
+          "anchor_x": 73.35044919999999,
+          "anchor_y": 368.9208072,
+          "raw": "4",
+          "unit_hint": null,
+          "value": 4.0
+        },
+        {
+          "anchor_x": 73.35044919999999,
+          "anchor_y": 477.9621928,
+          "raw": "18",
+          "unit_hint": null,
+          "value": 18.0
+        },
+        {
+          "anchor_x": 61.6237896,
+          "anchor_y": 490.7736721,
+          "raw": "1",
+          "unit_hint": null,
+          "value": 1.0
+        },
+        {
+          "anchor_x": 73.3504492,
+          "anchor_y": 493.5395336,
+          "raw": "20",
+          "unit_hint": null,
+          "value": 20.0
+        },
+        {
+          "anchor_x": 61.6237896,
+          "anchor_y": 496.32800269999996,
+          "raw": "00",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 103.45028540000001,
+          "anchor_y": 499.5178256,
+          "raw": "20",
+          "unit_hint": null,
+          "value": 20.0
+        },
+        {
+          "anchor_x": 73.3504492,
+          "anchor_y": 509.11687440000003,
+          "raw": "22",
+          "unit_hint": null,
+          "value": 22.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.2.1 examines the global growth in granted AI patents from 2010 to",
+      "caption_bbox": {
+        "x0": 246.96,
+        "x1": 558.0126,
+        "y0": 595.9928,
+        "y1": 604.9928
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 256.96299999999997,
+        "y1": 524.713
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 42,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 79.71472080000001,
+          "anchor_y": 268.394445,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 0.5553149745980608,
+        "b": -150.9882229799755,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8630454,
+          "anchor_y": 271.896545,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.8630454,
+          "anchor_y": 307.9121414,
+          "raw": "20",
+          "unit_hint": null,
+          "value": 20.0
+        },
+        {
+          "anchor_x": 81.86304539999999,
+          "anchor_y": 343.9277378,
+          "raw": "40",
+          "unit_hint": null,
+          "value": 40.0
+        },
+        {
+          "anchor_x": 81.86304539999999,
+          "anchor_y": 487.99012339999996,
+          "raw": "120",
+          "unit_hint": null,
+          "value": 120.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.2.2 showcases the regional breakdown of granted the Pacific, with North America being the next largest AI patents, as in the number of patents filed in different contributorat 14.2%. Since 2010,the gap inAI patent grants regions acrosstheworld.As of2023,the bulk oftheworld\u2019s between East Asia and the Pacific and North America has granted AI patents (82.4%) originated from East Asia and steadilywidened. Granted AI patents (% of world total) by region, 2010\u201323",
+      "caption_bbox": {
+        "x0": 54.0001,
+        "x1": 545.0275,
+        "y0": 638.3086,
+        "y1": 647.3176
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 301.05,
+        "y1": 568.8
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 43,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.42661005523891665,
+        "b": -139.80414022906103,
+        "r2": 0.9999999990668412
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 79.86596779999999,
+          "anchor_y": 398.03084379999996,
+          "raw": "30%",
+          "unit_hint": "%",
+          "value": 30.0
+        },
+        {
+          "anchor_x": 79.86596779999999,
+          "anchor_y": 491.7960691999999,
+          "raw": "70%",
+          "unit_hint": "%",
+          "value": 70.0
+        },
+        {
+          "anchor_x": 79.86596779999999,
+          "anchor_y": 515.2321223999999,
+          "raw": "80%",
+          "unit_hint": "%",
+          "value": 80.0
+        },
+        {
+          "anchor_x": 79.86596779999999,
+          "anchor_y": 538.6751797999999,
+          "raw": "90%",
+          "unit_hint": "%",
+          "value": 90.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.3.11 demonstrates the parameter count of machine Several of the figures below use a log scale to reflect the learning models in the Epoch dataset, categorized by exponential growth in AI model parameters and compute in the sector from which the models originate. Figure 1.3.12 recent years. visualizesthesamedata,butforasmallerselectionofnotable Number of parameters of notable AI models by sector, 2003\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9775000000001,
+        "y0": 540.2895999999998,
+        "y1": 549.2985999999999
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 204.56999999999994,
+        "y1": 472.32
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 52,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "log10",
+        "y_unit": "log",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 320.7530568,
+          "anchor_y": 204.4405024,
+          "raw": "Publicationdate",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 83.839566,
+          "anchor_y": 236.37566040000002,
+          "raw": "100",
+          "unit_hint": null,
+          "value": 100.0
+        },
+        {
+          "anchor_x": 80.165721,
+          "anchor_y": 275.340025,
+          "raw": "10",
+          "unit_hint": null,
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.3.16 highlights the training compute of notable models, required 38 billion petaFLOP. Creating cutting- machine learning models since 2012. For example, AlexNet, edge AI models now demands a colossal amount of data, oneofthemodelsthatpopularizedthenowstandardpractice computing power, and financial resources that are not of using GPUs to improve AI models, required an estimated available to academia. Most leading AI models are coming 470 petaFLOP for training.24 The original Transformer, from industry, a trend that was first highlighted in last year\u2019s released in 2017, required around 7,400 petaFLOP. OpenAI\u2019s AI Index. Although the gap has slightly narrowed this year, GPT-4o, one of the current state-of-the-art foundation the trend persists. Training compute of notable AI models by domain, 2012\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9982,
+        "y0": 652.3176,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 253.64300000000003,
+        "y1": 521.393
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 57,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 323.50432109999997,
+          "anchor_y": 253.51470240000003,
+          "raw": "Publicationdate",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 85.67880479999998,
+          "anchor_y": 320.1888446,
+          "raw": "10",
+          "unit_hint": null,
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.3.17 compares the training compute of notable slowerthan the five times peryeartrend observed in the rest machine learning models from the United States and China, ofthe world since 2018. highlighting a key trend: Top-tier AI models from the U.S. Training compute of select notable AI models in the United States and China, 2018\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0036000000001,
+        "y0": 596.2745999999997,
+        "y1": 605.3015999999999
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 268.74800000000005,
+        "y1": 536.498
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 58,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "log10",
+        "y_unit": "log",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 319.50342109999997,
+          "anchor_y": 268.6212024,
+          "raw": "Publicationdate",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 81.35892060000005,
+          "anchor_y": 303.1939438,
+          "raw": "100",
+          "unit_hint": null,
+          "value": 100.0
+        },
+        {
+          "anchor_x": 81.35892060000005,
+          "anchor_y": 324.7598756,
+          "raw": "1000",
+          "unit_hint": null,
+          "value": 1000.0
+        },
+        {
+          "anchor_x": 77.6768218,
+          "anchor_y": 367.8989256,
+          "raw": "100",
+          "unit_hint": null,
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.3.25 visualizes the training cost of all AI models for $170 million. As the AI landscape grows more competitive, which the AI Index has estimates. companies are disclosing less about their training processes,",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9991,
+        "y0": 624.3095999999999,
+        "y1": 633.3095999999999
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 132.798,
+        "y1": 400.548
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 66,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 202.8998551,
+          "anchor_y": 157.8608435,
+          "raw": "g",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 202.8998551,
+          "anchor_y": 161.87430740000002,
+          "raw": "a",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 202.8998551,
+          "anchor_y": 165.5375563,
+          "raw": "t",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 202.8998551,
+          "anchor_y": 167.95403980000003,
+          "raw": "r",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 83.3509878,
+          "anchor_y": 237.3189524,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.4.1 illustrates the peak computational performance of ML hardware",
+      "caption_bbox": {
+        "x0": 238.32,
+        "x1": 558.0233999999999,
+        "y0": 620.5653,
+        "y1": 629.5653
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 78.66499999999996,
+        "y1": 346.415
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 68,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 319.00312109999993,
+          "anchor_y": 78.53580239999997,
+          "raw": "Publicationdate",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 74.8147,
+          "anchor_y": 269.8795152,
+          "raw": "10",
+          "unit_hint": null,
+          "value": 10.0
+        },
+        {
+          "anchor_x": 81.85052400000001,
+          "anchor_y": 273.32313280000005,
+          "raw": "15",
+          "unit_hint": null,
+          "value": 15.0
+        },
+        {
+          "anchor_x": 74.5881,
+          "anchor_y": 302.6902152,
+          "raw": "10",
+          "unit_hint": null,
+          "value": 10.0
+        },
+        {
+          "anchor_x": 81.850512,
+          "anchor_y": 306.13383280000005,
+          "raw": "16",
+          "unit_hint": null,
+          "value": 16.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.4.4, based on the Epoch AI notable machine learning reportedhardwarewastheA100,usedby64models,followed models dataset, examines the hardware used to train notable by the V100. An increasing number of models are now being machine learning models. As of 2024, the most commonly trained onthe H100,with 15 reported bythe end of2024. Price-performance of leading Nvidia data center GPUs for machine learning",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0152999999998,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 51.0,
+        "x1": 555.0,
+        "y0": 344.251,
+        "y1": 612.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 70,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 1.4.7 illustrates the carbon emissions of selected The carbon emissions from training frontier AI models AI models, sorted by their release year. To estimate have steadily increased over time. While AlexNet\u2019s these emissions, the AI Index used carbon data emissions were negligible, GPT-3 (released in 2020) published by model developers and supplemented it reportedly emitted around 588 tons of carbon during with calculations from a widely used online AI training training, GPT-4 (2023) emitted 5,184 tons, and Llama 3.1 emissions calculator. This step was necessary as 405B(2024)emitted8,930tons.DeepSeekV3,released many developers do not disclose their models\u2019 carbon in 2024, and whose performance is comparable to footprints. The calculator estimates emissions based OpenAI\u2019s o1, is estimatedto have emissions comparable on the type of hardware used for training, total training to the GPT-3, released five years ago. For context, on hours, cloud provider, and training region.31 average,Americansemit18.08tonsofcarbonpercapita",
+      "caption_bbox": {
+        "x0": 65.4775,
+        "x1": 529.1985000000001,
+        "y0": 608.4901,
+        "y1": 617.4901
+      },
+      "chart_bbox": {
+        "x0": 53.247,
+        "x1": 558.227,
+        "y0": 135.36,
+        "y1": 669.599
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 73,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 319.68135359999997,
+          "anchor_y": 215.43733070000008,
+          "raw": "g",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 319.68135359999997,
+          "anchor_y": 219.245546,
+          "raw": "a",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 319.68135359999997,
+          "anchor_y": 222.7214563,
+          "raw": "t",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 319.68135359999997,
+          "anchor_y": 225.01436080000008,
+          "raw": "r",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 380.2363296,
+          "anchor_y": 225.71220130000006,
+          "raw": "R L",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 66.60233162550149,
+        "b": -18233.967813325857,
+        "r2": 0.9999999984005284
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 95.22483199999999,
+          "anchor_y": 273.7746654,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 95.22483199999999,
+          "anchor_y": 333.82882499999994,
+          "raw": "4,000",
+          "unit_hint": null,
+          "value": 4000.0
+        },
+        {
+          "anchor_x": 95.22483199999999,
+          "anchor_y": 363.8625509,
+          "raw": "6,000",
+          "unit_hint": null,
+          "value": 6000.0
+        },
+        {
+          "anchor_x": 95.22483199999999,
+          "anchor_y": 393.8896306999999,
+          "raw": "8,000",
+          "unit_hint": null,
+          "value": 8000.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 1.6.2 reports GitHub AI projects by geographic contributor with 19.9%, followed closely by Europe, which area since 2011. As of 2024, a significant share of GitHub accounted for 19.5%. Notably, the share of open-source AI AI projects were located in the United States, accounting projects on GitHub from U.S.-based developers has declined for 23.4% of contributions. India was the second largest since 2016 and appears to have stabilized in recent years. GitHub AI projects (% of total) by geographic area, 2011\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0009000000001,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 319.766,
+        "y1": 587.5150000000001
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 1.",
+      "object_id": "obj_0000",
+      "page_index": 78,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.28021880268726457,
+        "b": -96.35854343275146,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8313124,
+          "anchor_y": 343.8689428,
+          "raw": "0%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.83131239999997,
+          "anchor_y": 379.5553418,
+          "raw": "10%",
+          "unit_hint": "%",
+          "value": 10.0
+        },
+        {
+          "anchor_x": 81.83131239999997,
+          "anchor_y": 450.9281398,
+          "raw": "30%",
+          "unit_hint": "%",
+          "value": 30.0
+        },
+        {
+          "anchor_x": 81.83131239999997,
+          "anchor_y": 486.6145388,
+          "raw": "40%",
+          "unit_hint": "%",
+          "value": 40.0
+        },
+        {
+          "anchor_x": 81.83131239999997,
+          "anchor_y": 522.3009378,
+          "raw": "50%",
+          "unit_hint": "%",
+          "value": 50.0
+        },
+        {
+          "anchor_x": 81.83131239999997,
+          "anchor_y": 557.9873368000001,
+          "raw": "60%",
+          "unit_hint": "%",
+          "value": 60.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 2.2.7 provides a snapshot of the top 10 models on the AI Index, the difference in Arena scores between the top ChatbotArenaLeaderboardasofJanuary2025.Interestingly, model and the 10th-ranked model was 11.9%.6 By 2025, this the performance gap between top leaderboard models has gap had decreased to just 5.4%. This convergence highlights narrowedovertime.In2023,accordingtodatafromthe2024 a growing parity in the quality of recent LLMs. LMSYS Chatbot Arena for LLMs: Elo rating (overall)",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0162000000001,
+        "y0": 405.0277999999999,
+        "y1": 414.03679999999997
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 84.731,
+        "y1": 352.48
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 2.",
+      "object_id": "obj_0000",
+      "page_index": 107,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 505.08403995000003,
+          "anchor_y": 115.93842779999989,
+          "raw": "k 2",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 508.36872255000003,
+          "anchor_y": 113.58833849999996,
+          "raw": "in 4",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 512.9412189,
+          "anchor_y": 111.55029649999994,
+          "raw": "g -1",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 523.17403545,
+          "anchor_y": 105.0468967999999,
+          "raw": "x 20",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 0.5386118553139971,
+        "b": 1203.797224321444,
+        "r2": 0.9999999985629393
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 178.61252559999997,
+          "raw": "1,300",
+          "unit_hint": null,
+          "value": 1300.0
+        },
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 197.1806598,
+          "raw": "1,310",
+          "unit_hint": null,
+          "value": 1310.0
+        },
+        {
+          "anchor_x": 83.35069140000002,
+          "anchor_y": 215.7417898,
+          "raw": "1,320",
+          "unit_hint": null,
+          "value": 1320.0
+        },
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 252.8780582,
+          "raw": "1,340",
+          "unit_hint": null,
+          "value": 1340.0
+        },
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 271.4461924,
+          "raw": "1,350",
+          "unit_hint": null,
+          "value": 1350.0
+        },
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 290.00732239999996,
+          "raw": "1,360",
+          "unit_hint": null,
+          "value": 1360.0
+        },
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 308.57545659999994,
+          "raw": "1,370",
+          "unit_hint": null,
+          "value": 1370.0
+        },
+        {
+          "anchor_x": 83.3506914,
+          "anchor_y": 327.1435907999999,
+          "raw": "1,380",
+          "unit_hint": null,
+          "value": 1380.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 2.2.14 juxtaposes the scores of GPT-4o, OpenAI\u2019s 2024, a notoriously difficult mathematics competition. previous state-of-the-art model,with o1 and o1-previewon Finally,o3demonstratesmorecomplexreasoningthanany avarietyofbenchmarks.7Forexample,o1outperformsGPT- other AI model known today, posting an 87.5% accuracy 4o with a 2.8-point gain on MMLU, 34.5 points on MATH, rate on theARC-AGI machine intelligence benchmark and 26.7 points on GPQA Diamond, and 65.1 points on AIME passing the previous record of 55.5%. GPT-4o vs. o1-preview vs. o1 on select benchmarks",
+      "caption_bbox": {
+        "x0": 64.08,
+        "x1": 548.2782000000001,
+        "y0": 604.1153,
+        "y1": 613.1153
+      },
+      "chart_bbox": {
+        "x0": 53.02,
+        "x1": 558.0,
+        "y0": 100.79999999999995,
+        "y1": 663.0279999999999
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 2.",
+      "object_id": "obj_0000",
+      "page_index": 112,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 140.3057231,
+          "anchor_y": 483.7706788,
+          "raw": "88.00%",
+          "unit_hint": "%",
+          "value": 88.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 02 in 2024, its most advanced model yet. Standing andrespondstoqueriesaboutitsbehavior.Figure\u2019ssuccess 5 feet 6 inches tall, weighing 154 pounds, and capable of follows that of other companies that released humanoid handling a 44-pound payload, Figure 02 operates for up robots, like Tesla\u2019s Optimus, first launched in 2002 and to five hours on a single charge. Figure robots are able redesignedin2023,andBostonDynamics\u2019Atlashumanoid. Figure robot making coffee",
+      "caption_bbox": {
+        "x0": 64.07999999999998,
+        "x1": 547.9208,
+        "y0": 533.9450999999999,
+        "y1": 542.9450999999999
+      },
+      "chart_bbox": {
+        "x0": 53.02,
+        "x1": 558.0,
+        "y0": 89.27999999999997,
+        "y1": 663.0269999999999
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 02",
+      "object_id": "obj_0000",
+      "page_index": 151,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 3.3.3 presents the AI-related RAI risks that The gap is particularly pronounced for intellectual property organizations consider relevant and are actively working to infringement(57%relevant,38%mitigated)andorganizational mitigate. Cybersecurity (66%), regulatory compliance (63%), reputation (45% relevant, 29% mitigated). Risks related to and personal privacy (60%) rank as the top concerns, yet explainability (40%) and fairness (34%) were selected by a mitigation efforts consistently fall short. Not surprisingly, in smaller share of respondents, with mitigation rates dropping every risk category, fewer organizations take active steps further, to 31% and 26%, respectively. to mitigate risks than those that recognize them as relevant. AI risks: considered relevant vs. actively mitigated, 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.2421,
+        "y0": 652.2905999999998,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 268.745,
+        "y1": 536.495
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 3.",
+      "object_id": "obj_0000",
+      "page_index": 176,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 3.3.4 and Figure 3.3.5 present data on the number of AI incidents reported by organizations over the past year. Only 8% of surveyed organizations reported experiencing AI-related incidents. Among those affected, the majority\u201442%\u2014reported encountering just one ortwo incidents. Percentage of organizations that have experienced AI incidents, 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.2249999999999,
+        "y0": 652.3176,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 465.027,
+        "y1": 600.027
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 3.",
+      "object_id": "obj_0000",
+      "page_index": 177,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 3.3.7 reports the main obstacles organizations noted key challenges. Encouragingly, only 16% reported a lack of to implementing RAI measures. Respondents primarily cited executive support as a barrier, suggesting that leadership knowledge and training gaps (51%), resource or budget buy-in is not a major impediment to RAI adoption. constraints (45%), and regulatory uncertainty (40%) as Main obstacles to the implementation of responsible AI measures, 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.2169,
+        "y0": 651.6812,
+        "y1": 660.6902
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 299.157,
+        "y1": 566.9069999999999
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 3.",
+      "object_id": "obj_0000",
+      "page_index": 179,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 3.3.8 shows the proportion of organizations (GDPR), while 41% cite the EU AI Act. Smaller proportions influenced by specific AI regulations in their RAI decision indicate influence from the OECD AI Principles (21%) and making. Among surveyed organizations, 65% report being President Biden\u2019s Executive Order on AI. influenced by the EU General Data Protection Regulation Percentage of organizations in uenced by AI regulations in responsible AI decision making",
+      "caption_bbox": {
+        "x0": 54.0001,
+        "x1": 545.0518000000001,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 51.0,
+        "x1": 555.0,
+        "y0": 309.297,
+        "y1": 577.047
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 3.",
+      "object_id": "obj_0000",
+      "page_index": 180,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.3 highlights the most sought-after AI skills in 0.2%. Since last year, most AI-related skill clusters tracked the U.S. labor market since 2010. Leading the demand was by Lightcast have had an increase in market share, with the artificial intelligence at 0.9%, followed closely by machine exception ofautonomous driving and robotics. GenerativeAI learning, also at 0.9%, and natural language processing at sawthe largest increase, growing by nearly a factor offour. AI job postings (% of all job postings) in the United States by skill cluster, 2010\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0054000000001,
+        "y0": 638.8136,
+        "y1": 647.8226
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 290.25,
+        "y1": 558.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 226,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.004571053551034462,
+        "b": -1.3950145233530247,
+        "r2": 0.9999999999113269
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 86.8467312,
+          "anchor_y": 305.183845,
+          "raw": "0.00%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 86.8467312,
+          "anchor_y": 348.9390824,
+          "raw": "0.20%",
+          "unit_hint": "%",
+          "value": 0.2
+        },
+        {
+          "anchor_x": 86.8467312,
+          "anchor_y": 480.19779040000003,
+          "raw": "0.80%",
+          "unit_hint": "%",
+          "value": 0.8
+        },
+        {
+          "anchor_x": 86.8467312,
+          "anchor_y": 523.9530278,
+          "raw": "1.00%",
+          "unit_hint": "%",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.2.4 compares the top 10 specialized skills sought has increased over the past decade, with Python\u2019s notable in AI job postings in 2024 versus those from 2012 to 2014.2 increase in popularity highlighting its ascendance as a On an absolute scale, the demand for every specialized skill preferred AI programming language. Top 10 specialized skills in 2024 AI job postings in the United States, 2012\u201314 vs. 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9991,
+        "y0": 652.3126,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 332.277,
+        "y1": 600.027
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 227,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 144.10530839999998,
+          "anchor_y": 363.88243980000004,
+          "raw": "Scalability",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.6 illustratesthe proportion ofAI job postings released in 2024 and 2023that referenced particulargenerativeAI skills. Generative AI skills in AI job postings in the United States, 2023 vs. 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0368999999997,
+        "y0": 646.7551,
+        "y1": 655.7551
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 366.14,
+        "y1": 633.89
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 228,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 127.98024909999998,
+          "anchor_y": 397.74503980000003,
+          "raw": "Multimodalmodels",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 166.2411372,
+          "anchor_y": 393.2297256,
+          "raw": "44",
+          "unit_hint": null,
+          "value": 44.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 170.2578744,
+          "anchor_y": 396.7318256,
+          "raw": "44",
+          "unit_hint": null,
+          "value": 44.0
+        },
+        {
+          "anchor_x": 176.5521466,
+          "anchor_y": 419.0528256,
+          "raw": "400",
+          "unit_hint": null,
+          "value": 400.0
+        },
+        {
+          "anchor_x": 170.3944612,
+          "anchor_y": 441.3737256,
+          "raw": "64",
+          "unit_hint": null,
+          "value": 64.0
+        },
+        {
+          "anchor_x": 172.697043,
+          "anchor_y": 463.6946256,
+          "raw": "132",
+          "unit_hint": null,
+          "value": 132.0
+        },
+        {
+          "anchor_x": 184.40550159999998,
+          "anchor_y": 508.3365256,
+          "raw": "1,323",
+          "unit_hint": null,
+          "value": 1323.0
+        },
+        {
+          "anchor_x": 185.0790982,
+          "anchor_y": 530.6575256,
+          "raw": "1,393",
+          "unit_hint": null,
+          "value": 1393.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.2.7 shows the percentage of U.S. job postings job postings in 2024 compared to 2023, except for public requiringAIskillsbyindustrysectorfrom2023to2024.Nearly administration. every sector experienced an increase in the proportion of AI AI job postings (% of all job postings) in the United States by sector, 2023 vs. 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0144,
+        "y0": 638.8136,
+        "y1": 647.8226
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 319.764,
+        "y1": 587.514
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 229,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 539.5522459,
+          "anchor_y": 365.80112560000003,
+          "raw": "2024",
+          "unit_hint": null,
+          "value": 2024.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.8 highlights the number of AI job postings in the United States",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 205.40700000000007,
+        "y0": 638.3176,
+        "y1": 647.3176
+      },
+      "chart_bbox": {
+        "x0": 153.36,
+        "x1": 612.0,
+        "y0": 399.0,
+        "y1": 666.75
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 230,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 355.12863322,
+          "anchor_y": 444.8764645373278,
+          "raw": "HI FL",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.9 demonstrates what",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 205.19370000000004,
+        "y0": 554.3025999999999,
+        "y1": 563.3025999999999
+      },
+      "chart_bbox": {
+        "x0": 153.36,
+        "x1": 612.0,
+        "y0": 399.0,
+        "y1": 666.75
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0001",
+      "page_index": 230,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 355.12863322,
+          "anchor_y": 444.8764645373278,
+          "raw": "HI FL",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.11 illustrates trends in four",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 211.15170000000006,
+        "y0": 540.2945999999998,
+        "y1": 549.2945999999998
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 128.25,
+        "y1": 396.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 231,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.014641832365350575,
+        "b": -2.0965044415906977,
+        "r2": 0.999999999498247
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 86.86629880000001,
+          "anchor_y": 143.18384499999996,
+          "raw": "0.00%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 86.86629880000001,
+          "anchor_y": 177.33632419999998,
+          "raw": "0.50%",
+          "unit_hint": "%",
+          "value": 0.5
+        },
+        {
+          "anchor_x": 86.86629880000001,
+          "anchor_y": 245.63427839999997,
+          "raw": "1.50%",
+          "unit_hint": "%",
+          "value": 1.5
+        },
+        {
+          "anchor_x": 86.86629880000001,
+          "anchor_y": 279.77975339999995,
+          "raw": "2.00%",
+          "unit_hint": "%",
+          "value": 2.0
+        },
+        {
+          "anchor_x": 86.86629880000001,
+          "anchor_y": 348.07770759999994,
+          "raw": "3.00%",
+          "unit_hint": "%",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.2.12 shows how AI-related job postings have been AI job postings\u2014a particularly notable change in California distributed across the top four states over time. In 2024, all and New York, both of which had experienced decreases four states reversed multiyear declines in their proportion of since 2020. Percentage of US AI job postings by select US state, 2010\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 332.277,
+        "y1": 600.027
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 232,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.12056801812704168,
+        "b": -41.86253546721982,
+        "r2": 0.9999999992722952
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8752054,
+          "anchor_y": 347.211445,
+          "raw": "0%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.8752054,
+          "anchor_y": 388.68331320000004,
+          "raw": "5%",
+          "unit_hint": "%",
+          "value": 5.0
+        },
+        {
+          "anchor_x": 81.8752054,
+          "anchor_y": 430.1481772,
+          "raw": "10%",
+          "unit_hint": "%",
+          "value": 10.0
+        },
+        {
+          "anchor_x": 81.87520540000003,
+          "anchor_y": 554.5637818,
+          "raw": "25%",
+          "unit_hint": "%",
+          "value": 25.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.2.13 reports the relative AI hiring rate year-over-year (28.7%). This means, for example, that in 2024 in India, the ratio by geographic area. The overall hiring rate is computed ratio ofAI talent hiring relative to overall hiring grew 33.4%. Relative AI hiring rate year-over-year ratio by geographic area, 2024",
+      "caption_bbox": {
+        "x0": 54.0001,
+        "x1": 557.9986,
+        "y0": 476.64269999999976,
+        "y1": 485.65369999999984
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 181.284,
+        "y1": 449.034
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 233,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.14 showcases the year-over-year ratio of AI hiring Chile have experienced notable upticks in AI hiring rates. bygeographicareasoverthepastfiveyears.Startingin2024, Other countries that have recently experienced similar rises several South American countries like Argentina, Brazil, and include Canada, India, South Africa, and the United States. 4Foreachmonth,LinkedIncalculatestheAIhiringrateinthegeographicarea,dividestheAIhiringratebytheoverallhiringrateinthatgeographicarea,calculatestheyear-over-yearchange ofthisratio,andthentakesthe12-monthmovingaverageusingthelast12months. 5Forbrevity,thevisualizationonlyincludesthetop15countriesforthismetric. Table ofContents Chapter4 Preview 233",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0009,
+        "y0": 147.5827999999999,
+        "y1": 156.59179999999992
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 181.284,
+        "y1": 449.034
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0001",
+      "page_index": 233,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.15 and Figure 4.2.16 highlight relative AI skill penetration of AI skills among engineers is estimated to be penetration. The aim of this indicator is to measure the 8% (4/50). intensity of AI skills in a particular country or by industry or gender. The AI skill penetration rate signals the prevalence For the period from 2015 to 2024, the countries with the of AI skills across occupations or the intensity with which highest AI skill penetration rates were the United States (2.6) LinkedIn members utilize AI skills in their jobs. For example, and India (2.5). They were followed by the United Kingdom thetop 50 skillsforthe occupation ofengineerare calculated (1.4), Germany (1.3), and Brazil (1.3). In the United States, based on the weighted frequency with which they appear in therefore, the relative penetration of AI skills was 2.6 times LinkedIn member profiles. If, for instance, four of the skills greater than the global average across the same set of that engineers possess belong to the AI skill group, the occupations. Relative AI skill penetration rate by geographic area, 2015\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 630.6416999999998,
+        "y1": 639.6777
+      },
+      "chart_bbox": {
+        "x0": 52.228,
+        "x1": 556.228,
+        "y0": 213.21000000000004,
+        "y1": 480.96000000000004
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 235,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.16 disaggregates AI skill penetration rates by same set of occupations in the country. For all countries in gender across different countries or regions. A country\u2019s the sample, with the exception of Saudi Arabia, the relative rate of 1.5 for women means female LinkedIn members in AI skill penetration rate is greater for men than women. India that country are 1.5 times more likely to list AI skills than the (1.9), United States (1.7), and Canada (1.0) have the highest average member in all countries pooled together across the reported relative AI skill penetration rates forwomen. Relative AI skill penetration rate across gender, 2015\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9910000000002,
+        "y0": 652.2995999999999,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.113,
+        "x1": 558.113,
+        "y0": 287.273,
+        "y1": 555.022
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 236,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 96.49083640000009,
+          "anchor_y": 330.0350304,
+          "raw": "Singapore",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 533.6902426,
+          "anchor_y": 325.2222256,
+          "raw": "Female",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.2.23 documents AI talent migration data over time. flowing into these countries. Countries with rising talent In the last few years, Israel, the Netherlands, and Canada, flows include the United Arab Emirates, Saudi Arabia, and among other countries, have seen declining net AI talent Luxembourg. migration figures, suggesting that less AI talent has been 6LinkedInmembershipvariesconsiderablyamongcountries,whichmakesinterpretingabsolutemovementsofmembersfromonecountrytoanotherdifficult.Tocomparemigration flowsbetweencountriesfairly,migrationflowsarenormalizedforthecountryofinterest.Forexample,ifcountryAisthecountryofinterest,allabsolutenetflowsintoandoutofcountry A(regardlessoforiginanddestinationcountries)arenormalizedbasedonLinkedInmembershipincountryAattheendofeachyearandmultipliedby10,000.Hence,thismetricindicates relativetalentmigrationofallothercountriestoandfromcountryA. Table ofContents Chapter4 Preview 241",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0144000000001,
+        "y0": 234.0811,
+        "y1": 243.0901
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 290.25,
+        "y1": 557.999
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 241,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.3.1 illustrates the trend in global corporate AI investment from",
+      "caption_bbox": {
+        "x0": 258.48,
+        "x1": 558.0153,
+        "y0": 595.9928,
+        "y1": 604.9928
+      },
+      "chart_bbox": {
+        "x0": 54.158,
+        "x1": 558.158,
+        "y0": 185.85300000000007,
+        "y1": 453.60200000000003
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 247,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 74.8676912,
+          "anchor_y": 192.27954499999998,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 1.6671248334534978,
+        "b": -329.86818388630985,
+        "r2": 0.9996291411119174
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 77.0160158,
+          "anchor_y": 195.78164499999997,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 110.8293676,
+          "anchor_y": 208.83712559999998,
+          "raw": "14.57",
+          "unit_hint": null,
+          "value": 14.57
+        },
+        {
+          "anchor_x": 150.1640014,
+          "anchor_y": 211.547751,
+          "raw": "19.04",
+          "unit_hint": null,
+          "value": 19.04
+        },
+        {
+          "anchor_x": 77.0160158,
+          "anchor_y": 226.13784780000003,
+          "raw": "50",
+          "unit_hint": null,
+          "value": 50.0
+        },
+        {
+          "anchor_x": 77.01601579999999,
+          "anchor_y": 286.8502534,
+          "raw": "150",
+          "unit_hint": null,
+          "value": 150.0
+        },
+        {
+          "anchor_x": 77.01601579999999,
+          "anchor_y": 347.562659,
+          "raw": "250",
+          "unit_hint": null,
+          "value": 250.0
+        },
+        {
+          "anchor_x": 77.01601579999999,
+          "anchor_y": 377.9188618,
+          "raw": "300",
+          "unit_hint": null,
+          "value": 300.0
+        },
+        {
+          "anchor_x": 77.01601579999999,
+          "anchor_y": 408.2750646,
+          "raw": "350",
+          "unit_hint": null,
+          "value": 350.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.3.6 visualizes the average size of AI private Figure 4.3.7 reports AI funding events disaggregated by investment events, calculated by dividing the total yearly size. In 2024, AI private investment events increased across AI private investment by the total number of AI private fundingsizecategoriesexceeding$100millionanddecreased investmentevents.From2023to2024,theaverageincreased or remained constant in smaller categories. In 2024, there significantly, growing from $31.6 million to $45.4 million. were 15 AI private investment events that involved funding",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.2178,
+        "y0": 652.2995999999999,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 290.25,
+        "y1": 558.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 251,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "pct_change_or_pp"
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 74.699646,
+          "anchor_y": 301.68174500000003,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 0.2059518035190174,
+        "b": -62.85304820881602,
+        "r2": 0.9999999996449366
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 76.84797060000001,
+          "anchor_y": 305.183845,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 76.84797060000001,
+          "anchor_y": 329.46040220000003,
+          "raw": "5",
+          "unit_hint": null,
+          "value": 5.0
+        },
+        {
+          "anchor_x": 76.8479706,
+          "anchor_y": 378.01351660000006,
+          "raw": "15",
+          "unit_hint": null,
+          "value": 15.0
+        },
+        {
+          "anchor_x": 76.8479706,
+          "anchor_y": 426.57363520000007,
+          "raw": "25",
+          "unit_hint": null,
+          "value": 25.0
+        },
+        {
+          "anchor_x": 76.8479706,
+          "anchor_y": 475.1267496000001,
+          "raw": "35",
+          "unit_hint": null,
+          "value": 35.0
+        },
+        {
+          "anchor_x": 76.84797059999998,
+          "anchor_y": 499.4033068000001,
+          "raw": "40",
+          "unit_hint": null,
+          "value": 40.0
+        },
+        {
+          "anchor_x": 76.84797059999998,
+          "anchor_y": 523.6798640000001,
+          "raw": "45",
+          "unit_hint": null,
+          "value": 45.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.3.10, which looks at AI private investment over China (-1.9%) and increased in Europe (+60%) since 2023,the time by geographic area, suggests that the gap in private United States has seen a significant increase (+50.7%) during investments between the United States and other regions is the same period\u2014and a +78.3% increase since 2022. widening. While AI private investments have decreased in Global private investment in AI by geographic area, 2013\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9919,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 311.13,
+        "y1": 578.879
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 254,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "caption_percent"
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 79.68363980000001,
+          "anchor_y": 334.50380600000005,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 0.5265405862775635,
+        "b": -177.97382791051902,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8319644,
+          "anchor_y": 338.00590600000004,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.83196439999999,
+          "anchor_y": 413.97345920000004,
+          "raw": "40",
+          "unit_hint": null,
+          "value": 40.0
+        },
+        {
+          "anchor_x": 81.83196439999999,
+          "anchor_y": 451.95723580000003,
+          "raw": "60",
+          "unit_hint": null,
+          "value": 60.0
+        },
+        {
+          "anchor_x": 81.83196439999999,
+          "anchor_y": 489.94101240000003,
+          "raw": "80",
+          "unit_hint": null,
+          "value": 80.0
+        },
+        {
+          "anchor_x": 81.83196439999999,
+          "anchor_y": 527.924789,
+          "raw": "100",
+          "unit_hint": null,
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.3.14 presents data on newly funded AI companies with Europe, has seen significant increases in the number of in specific geographic regions, highlighting a decade-long newAI companies, in contrastto China,which experienced a pattern in which the United States consistently surpasses second consecutive annual decline. both Europe and China. Since 2022, the United States, along Number of newly funded AI companies by geographic area, 2013\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.2142000000001,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 53.407,
+        "x1": 560.2280000000001,
+        "y0": 308.911,
+        "y1": 578.159
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 258,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 79.234467,
+          "anchor_y": 328.5848524,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 5.387788506136991,
+        "b": -1789.3338702417418,
+        "r2": 0.999999999433643
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.394826,
+          "anchor_y": 332.1065524,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.394826,
+          "anchor_y": 369.2323138,
+          "raw": "200",
+          "unit_hint": null,
+          "value": 200.0
+        },
+        {
+          "anchor_x": 81.394826,
+          "anchor_y": 406.3510318,
+          "raw": "400",
+          "unit_hint": null,
+          "value": 400.0
+        },
+        {
+          "anchor_x": 81.39482600000001,
+          "anchor_y": 480.5955112,
+          "raw": "800",
+          "unit_hint": null,
+          "value": 800.0
+        },
+        {
+          "anchor_x": 81.394826,
+          "anchor_y": 517.7142292,
+          "raw": "1,000",
+          "unit_hint": null,
+          "value": 1000.0
+        },
+        {
+          "anchor_x": 81.394826,
+          "anchor_y": 554.8329471999999,
+          "raw": "1,200",
+          "unit_hint": null,
+          "value": 1200.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 4.3.15 compares global private AI investment byfocus prominence of AI infrastructure, research, and governance area in 2024 versus 2023. The focus areas that attracted the reflects large investments in companies specifically building most investment in 2024 were AI infrastructure/research/ AI applications, such as OpenAI, Anthropic, and xAI. governance ($37.3 billion); data management and processing Global private investment in AI by focus area, 2023 vs. 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9919000000001,
+        "y0": 624.2955999999999,
+        "y1": 633.3136
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 205.538,
+        "y1": 555.409
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 259,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 161.33704245,
+          "anchor_y": 256.7995447999999,
+          "raw": "Agritech",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 538.42143435,
+          "anchor_y": 251.77581680000003,
+          "raw": "2024",
+          "unit_hint": null,
+          "value": 2024.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.4.4 presents global AI usage by organizations, organizations\u2019 reported use grew by 27 percentage points. segmented by regions. In 2024, surveyed respondents North America remains the leader in use of AI (82%), but in every region reported increased use of AI compared onlybyasmallmargin.Europealsoexperiencedasignificant with 2023. One of the most significant year-over-year increase inAI usage rates, growing by 23 percentage points growth rates in AI use was seen in Greater China, where to 80% since 2023. AI use by organizations in the world, 2023 vs. 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9910000000002,
+        "y0": 652.2995999999999,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 285.325,
+        "y1": 553.0740000000001
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 264,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 532.0460525,
+          "anchor_y": 321.70352560000003,
+          "raw": "2023",
+          "unit_hint": null,
+          "value": 2023.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.4.6 examines the proportion of respondents savings were supply chain and inventory management that report cost decreases and revenue increases from (61%), service operations (58%), and both human resources their organizations\u2019 use of generative AI in each business and strategy and corporate finance (56%). For revenue function. Overall, respondents report both cost reductions gains, the functions most commonly reporting benefits and revenue increases across various functions as a result from generative AI include strategy and corporate finance of using generative AI, most commonly at low levels. The (70%), supply chain and inventory management (67%), and areas where respondents most frequently reported cost marketing and sales (66%). Cost decrease and revenue increase from generative AI use by function, 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0153000000004,
+        "y0": 652.2905999999998,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 265.095,
+        "y1": 532.845
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 266,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.4.7 depicts the variation in generative AI usage (78%), which is shown in Figure 4.4.1. The use gap between among businesses across different regions of the world. AI overall and generative AI has contracted sharply from 22 Acrossallregions,reporteduseofgenerativeAIinatleastone percentage points in 2023 to 7 percentage points in 2024, business function reached 71% in 2024, more than doubling signaling an accelerated usage of generative AI capabilities. from 33% in 2023. This amount is just 7 percentage points NorthAmerica (74%), Europe (73%), and GreaterChina (73%) lowerthanthe percentagewho reported using anyform ofAI lead in organizations\u2019 use of generative AI. Generative AI use by organizations in the world, 2023 vs. 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0216,
+        "y0": 652.2995999999998,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 279.4069999999999,
+        "y1": 547.1569999999999
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 267,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 533.0460525,
+          "anchor_y": 319.5891256,
+          "raw": "2023",
+          "unit_hint": null,
+          "value": 2023.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 4.5.1 reports the total number of industrial robots installed worldwide byyear. In 2023, industrial robot installations decreased slightly,with 541,000 units marking a 2.2% decrease from 2022. This reflects the first year-over-year decrease since 2019.",
+      "caption_bbox": {
+        "x0": 223.92,
+        "x1": 557.9865000000002,
+        "y0": 521.4817999999999,
+        "y1": 530.4817999999999
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.01159205,
+        "y0": 201.817,
+        "y1": 469.567
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 4.",
+      "object_id": "obj_0000",
+      "page_index": 273,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 75.68817680000001,
+          "anchor_y": 213.248245,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 2.506961895858849,
+        "b": -543.3848558292595,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 77.83650140000002,
+          "anchor_y": 216.75034499999998,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 77.83650140000002,
+          "anchor_y": 376.30602099999993,
+          "raw": "400",
+          "unit_hint": null,
+          "value": 400.0
+        },
+        {
+          "anchor_x": 77.83650140000002,
+          "anchor_y": 416.1949399999999,
+          "raw": "500",
+          "unit_hint": null,
+          "value": 500.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 5.1.1 illustrates the researchers\u2019 findings. The objective in this case is to maximize the fitness value, with higher scores indicating better performance. The researchers compared their proposed method\u2019s fitness score against that of the default evolutionary algorithm (EA) approach.1 The study revealed that this optimization extends beyond single- objective tasks to include constrained, budget-limited, and multiobjective scenarios. This compelling finding highlights theemergentpropertiesofstate-of-the-artLLMs,suggesting",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 294.7392,
+        "y0": 354.0850999999998,
+        "y1": 363.0850999999998
+      },
+      "chart_bbox": {
+        "x0": 317.25,
+        "x1": 557.9999755,
+        "y0": 248.73040630000003,
+        "y1": 522.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 5.",
+      "object_id": "obj_0000",
+      "page_index": 286,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 5.3.3 presents leading clinical imaging modeling approaches, notable releases per approach, and key challenges associated with each. Imaging modeling approaches and notable AI models",
+      "caption_bbox": {
+        "x0": 53.56,
+        "x1": 557.5959999999998,
+        "y0": 498.8302,
+        "y1": 507.8302
+      },
+      "chart_bbox": {
+        "x0": 157.625,
+        "x1": 288.125,
+        "y0": 118.98299999999995,
+        "y1": 440.515
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 5.",
+      "object_id": "obj_0000",
+      "page_index": 299,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 5.4.13 highlights various medical fields and illustrates howAI integrates social determinants of health in each. Field Recentresearch Descriptionofintegration Oncology Istasyet al., 2024 In cancercare,AI-driventools have been developedto considerSDoH intreatment planning.",
+      "caption_bbox": {
+        "x0": 53.6799,
+        "x1": 511.9553999999997,
+        "y0": 638.8226,
+        "y1": 647.8226
+      },
+      "chart_bbox": {
+        "x0": 216.7199,
+        "x1": 557.9999,
+        "y0": 476.421,
+        "y1": 622.813
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 5.",
+      "object_id": "obj_0000",
+      "page_index": 312,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "log10",
+        "y_unit": "log",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 5.5.5 and Figure 5.5.6 show the number and total 337in2024(Figure5.5.5).Similarly,totalfundingsoaredfrom funding of NIH grants for medical AI ethics projects by fiscal $16 million in 2023to $276 million in 2024\u2014an almost 17-fold year. The number of grants skyrocketed from 25 in 2023 to increase in just one year. Number of NIH grants for medical AI ethics by scal NIH grant funding for medical AI ethics by scal year, year, 2020\u201324 2020\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9802000000001,
+        "y0": 652.3118,
+        "y1": 661.3208
+      },
+      "chart_bbox": {
+        "x0": 52.04,
+        "x1": 298.612,
+        "y0": 336.699,
+        "y1": 601.027
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 5.",
+      "object_id": "obj_0000",
+      "page_index": 320,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 189.84294645,
+          "anchor_y": 363.1738848,
+          "raw": "7",
+          "unit_hint": null,
+          "value": 7.0
+        }
+      ],
+      "y_mapping": {
+        "a": 1.7243786626203716,
+        "b": -615.0743758694375,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 79.52448009999999,
+          "anchor_y": 385.6892864,
+          "raw": "50",
+          "unit_hint": null,
+          "value": 50.0
+        },
+        {
+          "anchor_x": 79.52448009999999,
+          "anchor_y": 530.6690437,
+          "raw": "300",
+          "unit_hint": null,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.2.6 illustrates the total number of passed versus has almost tripled. Still, of all AI-related bills being proposed, proposed AI-related bills in the U.S. Congress and relatively few are passed. The significant increase in U.S. demonstratesasignificantincreaseinproposedlegislation.5In AI-related legislative activity likely reflects policymakers\u2019 the lastyear,the count ofproposedAI-related bills continued response to the increasing public awareness and capabilities to rise, increasing from 171 in 2023 to 221 in 2024. Since ofAI technologies, particularly generative AI.6 2022, the number of proposed U.S. federal AI-related bills Number of congressional AI-related proposed bills and passed laws in the United States, 2016\u201324",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0175,
+        "y0": 603.6676999999999,
+        "y1": 612.6777
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 238.317,
+        "y1": 506.067
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 340,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "log10",
+        "y_unit": "log",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 72.20397419999992,
+          "anchor_y": 262.7420360000001,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 1.0848160133557303,
+        "b": -288.8239438128327,
+        "r2": 0.9999999993182216
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 74.35229879999993,
+          "anchor_y": 266.244136,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 74.35229879999993,
+          "anchor_y": 293.89671760000004,
+          "raw": "30",
+          "unit_hint": null,
+          "value": 30.0
+        },
+        {
+          "anchor_x": 74.35229879999993,
+          "anchor_y": 321.54929920000006,
+          "raw": "60",
+          "unit_hint": null,
+          "value": 60.0
+        },
+        {
+          "anchor_x": 74.35229879999994,
+          "anchor_y": 432.1666298000001,
+          "raw": "180",
+          "unit_hint": null,
+          "value": 180.0
+        },
+        {
+          "anchor_x": 74.35229879999994,
+          "anchor_y": 459.8262156000001,
+          "raw": "210",
+          "unit_hint": null,
+          "value": 210.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.2.20 looks at the number of AI-related regulations Medicare and Medicaid Services (7) and the Commerce in the United States that have been released by different Department (7).AI regulations came from a record 42 unique American regulatory agencies since 2016.10 In 2024, the departments, up from 21 in 2023 and 17 in 2022. This trend Department of Health and Human Services issued the most reflects a growing interest in AI across a wider range of U.S. AI-related regulations (14), followed by the Centers for regulators. 10Regulationscanoriginatefrommultipleagencies,sothetotalsinFigure6.2.20donotfullyalignwiththoseinFigure6.2.19.Figure6.2.20referstodepartmentsasagencies,consistentwith theterminologyusedbytheFederalRegister,thesourceofthedata. Table ofContents Chapter6 Preview 350",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0201000000001,
+        "y0": 142.8999,
+        "y1": 151.9099
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 178.58299999999997,
+        "y1": 446.33299999999997
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 350,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "log10",
+        "y_unit": "log",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 71.20766739999996,
+          "anchor_y": 199.49142759999995,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ],
+      "y_mapping": {
+        "a": 0.2846888932585471,
+        "b": -57.79000271109233,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 73.35599199999997,
+          "anchor_y": 202.9935276,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 73.35599199999997,
+          "anchor_y": 238.11959059999998,
+          "raw": "10",
+          "unit_hint": null,
+          "value": 10.0
+        },
+        {
+          "anchor_x": 73.35599199999997,
+          "anchor_y": 308.37171659999996,
+          "raw": "30",
+          "unit_hint": null,
+          "value": 30.0
+        },
+        {
+          "anchor_x": 73.35599199999997,
+          "anchor_y": 378.62384259999993,
+          "raw": "50",
+          "unit_hint": null,
+          "value": 50.0
+        },
+        {
+          "anchor_x": 73.35599199999996,
+          "anchor_y": 413.7499055999999,
+          "raw": "60",
+          "unit_hint": null,
+          "value": 60.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.1 summarizes key figures on the number of AI- contracts (Figure 6.3.1 and Figure 6.3.2). In Europe, the",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0136,
+        "y0": 630.6727,
+        "y1": 639.6777
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0115920000001,
+        "y0": 299.251,
+        "y1": 567.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 354,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 6.3.5 illustrates public investment in AI in 2023. The ranked lower\u2014such as Romania, Greece, Hungary, and U.S.ledwith$831.0million,followedbytheUnitedKingdomat Poland\u2014broke into the top 10. This shift suggests a more $262.6 million. While Germany, Spain, and the U.K. remained balanced distribution ofAI-related funding across Europe. among Europe\u2019s top investors, countries that historically Public spending on AI-related contracts in select countries, 2023",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 560.2140000000002,
+        "y0": 652.3118,
+        "y1": 661.3208
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0116530500001,
+        "y0": 319.765,
+        "y1": 587.514
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 357,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 97.29904679999999,
+          "anchor_y": 343.77968940000005,
+          "raw": "Sweden",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 128.7123762,
+          "anchor_y": 347.2309256,
+          "raw": "4.77",
+          "unit_hint": null,
+          "value": 4.77
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.6 illustrates the trends in public AI investment increasesininvestment,witha400%year-over-yearincrease overtime acrosstwo significant regions ofAI investment,the in 2017, followed by another major spike of 200% year-over- United States and Europe. Both regions have seen substantial year in 2019\u2014a year that also saw a peak in the number of growth inAI-related spending overthe past decade. Notably, nationalAIstrategiesreleasedglobally.Thissustainedupward Europe\u2019s total AI investment in 2023 was approximately 67 trend illustrates how government interest and commitment times higherthan in 2013, compared to a fifteenfold increase to AI is growing in monetaryterms. in the United States. Europe experienced particularly sharp Public spending on AI-related contracts in the United States and Europe, 2013\u201323",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9991000000001,
+        "y0": 652.2937999999998,
+        "y1": 661.3208
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 276.571,
+        "y1": 544.32
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 358,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "caption_percent"
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 59.1249896,
+          "anchor_y": 309.4958234,
+          "raw": "u",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 59.1249896,
+          "anchor_y": 313.4602006,
+          "raw": "b",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 59.1249896,
+          "anchor_y": 317.6136912,
+          "raw": "l",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 59.1249896,
+          "anchor_y": 319.392758,
+          "raw": "i",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 81.8583328,
+          "anchor_y": 303.23718,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.7 charts the investment gap between Europe and indicating that European nations are closing the gap in total the U.S. over time. The disparity in AI investment widened AI-related public spending. until 2020 but has narrowed over the past three years, Di erence in public spending on AI-related contracts between the United States and Europe, 2013\u201323",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0054,
+        "y0": 652.3086,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 332.277,
+        "y1": 600.027
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 359,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 60.2762896,
+          "anchor_y": 367.9154006,
+          "raw": "b",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 60.2762896,
+          "anchor_y": 372.0688912,
+          "raw": "li",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 69.3165246,
+          "anchor_y": 371.38293920000007,
+          "raw": "c 100",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 3.613429115322333,
+        "b": -1254.624924212747,
+        "r2": 0.9999999999360112
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.8556596,
+          "anchor_y": 347.211445,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.85565959999998,
+          "anchor_y": 513.2600144000002,
+          "raw": "600",
+          "unit_hint": null,
+          "value": 600.0
+        },
+        {
+          "anchor_x": 81.8556596,
+          "anchor_y": 540.9336086000002,
+          "raw": "700",
+          "unit_hint": null,
+          "value": 700.0
+        },
+        {
+          "anchor_x": 81.8556596,
+          "anchor_y": 568.6072028000002,
+          "raw": "800",
+          "unit_hint": null,
+          "value": 800.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.8 documents public investment trends from 2013 public investment in both 2021 and 2023. These investments to 2023 across the top five European countries\u2014Belgium, followed the proposition of a national AI strategy by the AI France, Germany, Spain, and the U.K. The data reveals a Council\u2014an independent expert committee established steady increase in investment, marked by periodic peaks. in 2019 to advise the government and provide high-level Germany experienced substantial growth, particularly in leadership oftheAI ecosystem. Meanwhile, Belgium, France, 2019, following the launch of its national AI strategy in and Spain exhibited more modest but consistent growth. November 2018. The U.K. saw sharp increases in AI-related Public spending on AI-related contracts in top 5 European countries, 2013\u201323",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0036,
+        "y0": 652.3176,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 51.5,
+        "x1": 554.5,
+        "y0": 259.74,
+        "y1": 526.9580000000001
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 360,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 57.951014799999996,
+          "anchor_y": 296.55541289999996,
+          "raw": "b",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 57.951014799999996,
+          "anchor_y": 300.7006608,
+          "raw": "l",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 57.951014799999996,
+          "anchor_y": 302.476197,
+          "raw": "i",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 57.951014799999996,
+          "anchor_y": 304.2447429,
+          "raw": "c",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 1.4239021101701526,
+        "b": -401.0691816951736,
+        "r2": 0.9999999998652078
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 79.29361279999999,
+          "anchor_y": 281.66906900000004,
+          "raw": "0",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 79.2936128,
+          "anchor_y": 387.01288999999997,
+          "raw": "150",
+          "unit_hint": null,
+          "value": 150.0
+        },
+        {
+          "anchor_x": 79.2936128,
+          "anchor_y": 457.24443410000003,
+          "raw": "250",
+          "unit_hint": null,
+          "value": 250.0
+        },
+        {
+          "anchor_x": 79.2936128,
+          "anchor_y": 492.356711,
+          "raw": "300",
+          "unit_hint": null,
+          "value": 300.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.12 illustrates the steady rise in AI-related grant",
+      "caption_bbox": {
+        "x0": 311.4925,
+        "x1": 547.8244000000001,
+        "y0": 483.8901,
+        "y1": 492.8901
+      },
+      "chart_bbox": {
+        "x0": 54.02,
+        "x1": 558.0,
+        "y0": 78.12,
+        "y1": 669.599
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 363,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 66.5377488,
+          "anchor_y": 127.94383779999998,
+          "raw": "b",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 66.5377488,
+          "anchor_y": 132.01454560000002,
+          "raw": "li",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 66.5377488,
+          "anchor_y": 135.4948978,
+          "raw": "c",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 0.020781014531623142,
+        "b": -2.093388694787284,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 100.735635,
+          "raw": "0.00",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 172.916904,
+          "raw": "1.50",
+          "unit_hint": null,
+          "value": 1.5
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 196.977327,
+          "raw": "2.00",
+          "unit_hint": null,
+          "value": 2.0
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 221.03775000000002,
+          "raw": "2.50",
+          "unit_hint": null,
+          "value": 2.5
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 293.2190190000001,
+          "raw": "4.00",
+          "unit_hint": null,
+          "value": 4.0
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 317.27944200000013,
+          "raw": "4.50",
+          "unit_hint": null,
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.11 displays aggregate data on AI-related grant such as deep learning, natural language processing, and spending in the U.S. from 2013 to 2023. In that period, a",
+      "caption_bbox": {
+        "x0": 65.25,
+        "x1": 547.8505000000001,
+        "y0": 399.8660999999999,
+        "y1": 410.01009999999997
+      },
+      "chart_bbox": {
+        "x0": 54.02,
+        "x1": 558.0,
+        "y0": 78.12,
+        "y1": 669.599
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0001",
+      "page_index": 363,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 66.5377488,
+          "anchor_y": 127.94383779999998,
+          "raw": "b",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 66.5377488,
+          "anchor_y": 132.01454560000002,
+          "raw": "li",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 66.5377488,
+          "anchor_y": 135.4948978,
+          "raw": "c",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 0.020781014531623142,
+        "b": -2.093388694787284,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 100.735635,
+          "raw": "0.00",
+          "unit_hint": null,
+          "value": 0.0
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 172.916904,
+          "raw": "1.50",
+          "unit_hint": null,
+          "value": 1.5
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 196.977327,
+          "raw": "2.00",
+          "unit_hint": null,
+          "value": 2.0
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 221.03775000000002,
+          "raw": "2.50",
+          "unit_hint": null,
+          "value": 2.5
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 293.2190190000001,
+          "raw": "4.00",
+          "unit_hint": null,
+          "value": 4.0
+        },
+        {
+          "anchor_x": 88.81523520000002,
+          "anchor_y": 317.27944200000013,
+          "raw": "4.50",
+          "unit_hint": null,
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "caption": "Figure 6.3.13 illustrates the distribution of AI contract the Department of Health and Human Services (43.6%), values by funding agencies in the U.S. from 2013 to 2023. followed by the National Science Foundation (27.9%) and The greatest share of AI-related grants was allocated to the Department of Commerce (5.4%). Public spending on AI-related grants (% of total) by funding agency, 2013\u201323",
+      "caption_bbox": {
+        "x0": 65.25,
+        "x1": 547.812,
+        "y0": 602.7217999999999,
+        "y1": 611.7307999999999
+      },
+      "chart_bbox": {
+        "x0": 54.02,
+        "x1": 558.0,
+        "y0": 78.12,
+        "y1": 669.599
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 6.",
+      "object_id": "obj_0000",
+      "page_index": 364,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": [
+        {
+          "anchor_x": 186.1336888,
+          "anchor_y": 324.62277800000004,
+          "raw": "1.12%",
+          "unit_hint": "%",
+          "value": 1.12
+        }
+      ]
+    },
+    {
+      "caption": "Figure 8.1.1 also highlights respondents\u2019 growing concerns.",
+      "caption_bbox": {
+        "x0": 317.25,
+        "x1": 557.9901,
+        "y0": 479.56589999999983,
+        "y1": 488.56589999999983
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 108.22699999999998,
+        "y1": 375.977
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 400,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 136.37866275,
+          "anchor_y": 154.471682,
+          "raw": "mypersonaldata",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 541.0462525,
+          "anchor_y": 154.16432559999998,
+          "raw": "2023",
+          "unit_hint": null,
+          "value": 2023.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 8.1.1 shows the percentage of respondents who agree",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 294.7365,
+        "y0": 434.5929,
+        "y1": 443.5929
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 108.22699999999998,
+        "y1": 375.977
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0001",
+      "page_index": 400,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 136.37866275,
+          "anchor_y": 154.471682,
+          "raw": "mypersonaldata",
+          "unit_hint": null,
+          "value": null
+        },
+        {
+          "anchor_x": 541.0462525,
+          "anchor_y": 154.16432559999998,
+          "raw": "2023",
+          "unit_hint": null,
+          "value": 2023.0
+        }
+      ],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 8.1.3 shows responses to Ipsos\u2019 survey on AI products to five years. Conversely, just 58% of American respondents and services by country. On average, survey respondents thought that AI would profoundly change their life in the in China had the highest level of awareness, trust, and next three to five years, and 34% reported that products and excitement about AI\u2019s use in products and services: 81% of services using AI made them excited. respondents in China knew what products and services use AI, 80% reported that those products and services made Concerns about the privacy of personal data appear to be themexcited,76%trustedAItonotdiscriminateorshowbias, strongest in Japan and Canada, while concerns about AI and overall 86% believed that products and services using discriminating against certain groups was highest in Sweden AI would profoundly change their daily life in the next three and Belgium.",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9991000000001,
+        "y0": 652.2815999999998,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 54.0,
+        "x1": 558.0,
+        "y0": 245.06750920000002,
+        "y1": 513.2675171
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 402,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 8.1.4 illustrates respondents\u2019 answers to whether they the highest levels of nervousness and the lowest excitement are excited about AI and whether they are nervous about it. about AI. In contrast, several Asian countries, including Notable cross-country trends emerge. As previously noted, China, South Korea, and Indonesia, exhibit higherexcitement manyAnglospherenations\u2014suchastheUnitedKingdom,the and lower nervousness levels, with Japan standing as an United States, Canada, Australia, and New Zealand\u2014report exception to this trend. Global opinions about products and services using AI by country, 2024",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0207,
+        "y0": 652.2995999999999,
+        "y1": 661.3176
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 308.25,
+        "y1": 558.0
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 403,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [],
+      "y_mapping": {
+        "a": 0.48974713155717225,
+        "b": -161.95558453879076,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.85592220000001,
+          "anchor_y": 330.6922575,
+          "raw": "0%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.85592219999998,
+          "anchor_y": 351.110958,
+          "raw": "10%",
+          "unit_hint": "%",
+          "value": 10.0
+        },
+        {
+          "anchor_x": 81.85592219999998,
+          "anchor_y": 371.5296585,
+          "raw": "20%",
+          "unit_hint": "%",
+          "value": 20.0
+        },
+        {
+          "anchor_x": 81.85592219999998,
+          "anchor_y": 514.460562,
+          "raw": "90%",
+          "unit_hint": "%",
+          "value": 90.0
+        },
+        {
+          "anchor_x": 81.85592219999998,
+          "anchor_y": 534.8792625,
+          "raw": "100%",
+          "unit_hint": "%",
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "caption": "Figure 8.1.5 highlights the year-over-year change in answers that negative trend was led by sharp declines in respondents to particular AI-related questions. Overall, the AI Index who trust AI companies to protect their personal data. observes slightly rising concerns about the use of AI, with an average 0.6% decrease in positive responses. This is SouthAfricaandIrelandsawthesharpestaverageincreasesin largely driven by a 3% decrease in trust that companies that awareness, trust, and excitement about AI. Ireland\u2019s positive use AI will protect personal data, and a 2% decrease in trust trend appears to be led by positive user experiences, since it that AI will not discriminate or show bias toward any group reports the highest increase across countries in respondents of people.2 who say their daily lives have been profoundly impacted by",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0000000000001,
+        "y0": 624.3095999999999,
+        "y1": 633.3127999999999
+      },
+      "chart_bbox": {
+        "x0": 52.0,
+        "x1": 556.0,
+        "y0": 202.58749820000003,
+        "y1": 470.7875061
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 404,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 8.1.6 compares responses from the 2022 and 2024 the next three to five years has risen by 6%. Every country Ipsos surveys, highlighting shifts in sentiment since the except India, Malaysia, and Poland saw an increase in this launch of ChatGPT. Globally, the belief that AI-powered perception since 2022, with the largest jumps in Canada products and serviceswill profoundlychange dailylifewithin (17%) and Germany (15%).",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.2196,
+        "y0": 652.3118,
+        "y1": 661.3208
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 299.3350263,
+        "y1": 567.5350341999999
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 405,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 8.1.9 shows that 55% of global respondents said Within each country, respondents with an optimistic outlook they believe AI will reduce the amount of time it takes them onAI\u2019simpactontheeconomytendedtoexpressoptimismin to get things done, and 51% believe AI will improve their otherareas.Forexample,countriesthatexpressedthehighest entertainment options. Opinions on the economyand the job expectation that AI will positively impact their economy also market were more skeptical. In these sectors, just 36% and tended to believe that AI will reduce the amount of time it 31% of respondents believe AI will have a positive impact. takes to get things done and that AI will improve health. Figure 8.1.9 also shows significant range in respondents As a global average, 38% of respondents believe AI will who believe AI will improve the economy in their country. improve health. Mexico reported the highest rates of CountriesinAsiaarethemostoptimisticaboutAI\u2019seconomic optimism, with 56% believing that AI will have a positive impact, with 72% ofrespondents in China saying theyexpect impact on health. Conversely only 19% of respondents in AI to improve the economy, followed by 54% in Indonesia. Japan had positive expectations ofAI\u2019s impact on health.",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 558.0179999999999,
+        "y0": 574.6256999999996,
+        "y1": 583.6706999999999
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 557.0,
+        "y0": 114.83997009999996,
+        "y1": 383.039978
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "ok",
+        "warnings": [],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 408,
+      "render_mode": "none",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "level",
+        "y_unit_hint": null
+      },
+      "x_ticks": [],
+      "y_mapping": null,
+      "y_ticks": []
+    },
+    {
+      "caption": "Figure 8.1.10 and Figure 8.1.11 provide a correlative analysis of agreement, respectively. In contrast, sentiment is much more the preceding data, examining the extent to which responses positive in China, where 44% believe AI will enhance the job to certain questions are interrelated. Notably, there is a strong market, and 62%think itwill improvetheirjobs. correlation between respondents\u2019 agreement that AI will improve the job market and their beliefthat it will benefit their Similarly, countries where respondents believeAI will reduce",
+      "caption_bbox": {
+        "x0": 54.0,
+        "x1": 557.9810999999997,
+        "y0": 661.2937999999998,
+        "y1": 670.3208
+      },
+      "chart_bbox": {
+        "x0": 53.0,
+        "x1": 543.544,
+        "y0": 322.237,
+        "y1": 565.319
+      },
+      "chart_type": null,
+      "checks": {
+        "axis_mapping_r2": null,
+        "status": "unusable",
+        "warnings": [
+          "unsupported_chart_type:None"
+        ],
+        "x_tick_count": 0,
+        "y_tick_count": 0
+      },
+      "kind": "figure",
+      "label": "Figure 8.",
+      "object_id": "obj_0000",
+      "page_index": 409,
+      "render_mode": "vector",
+      "series": [],
+      "table_data": null,
+      "units": {
+        "scale_hint": "linear",
+        "y_unit": "percent",
+        "y_unit_hint": "percent"
+      },
+      "x_ticks": [
+        {
+          "anchor_x": 145.176908,
+          "anchor_y": 358.16259360000004,
+          "raw": "Poland",
+          "unit_hint": null,
+          "value": null
+        }
+      ],
+      "y_mapping": {
+        "a": 0.5031802121563757,
+        "b": -173.13418827509082,
+        "r2": 1.0
+      },
+      "y_ticks": [
+        {
+          "anchor_x": 81.08548900000002,
+          "anchor_y": 344.0798825,
+          "raw": "0%",
+          "unit_hint": "%",
+          "value": 0.0
+        },
+        {
+          "anchor_x": 81.08548900000002,
+          "anchor_y": 383.82707350000004,
+          "raw": "20%",
+          "unit_hint": "%",
+          "value": 20.0
+        },
+        {
+          "anchor_x": 81.08548900000004,
+          "anchor_y": 463.3214555000001,
+          "raw": "60%",
+          "unit_hint": "%",
+          "value": 60.0
+        },
+        {
+          "anchor_x": 81.08548900000002,
+          "anchor_y": 503.06864650000017,
+          "raw": "80%",
+          "unit_hint": "%",
+          "value": 80.0
+        },
+        {
+          "anchor_x": 81.08548900000002,
+          "anchor_y": 522.9422420000002,
+          "raw": "90%",
+          "unit_hint": "%",
+          "value": 90.0
+        },
+        {
+          "anchor_x": 81.08548900000004,
+          "anchor_y": 542.8158375000002,
+          "raw": "100%",
+          "unit_hint": "%",
+          "value": 100.0
+        }
+      ]
+    }
+  ],
+  "tables": []
+}

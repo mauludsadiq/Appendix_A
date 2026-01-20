@@ -1,0 +1,17 @@
+section,key,value
+overall,object_count,65
+overall,with_bbox,65
+overall,no_bbox,0
+overall,with_series,0
+overall,no_series,65
+status,ok,7
+status,unusable,58
+caption_bucket,economy,3
+caption_bucket,industry,7
+caption_bucket,other,28
+caption_bucket,policy,2
+caption_bucket,public opinion,7
+caption_bucket,rd,18
+chart_type,unknown,65
+render_mode,none,7
+render_mode,vector,58

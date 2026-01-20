@@ -1,0 +1,43 @@
+{
+  "artifacts": {
+    "coverage_summary_csv": "/Users/g.bogans/Downloads/Appendix_A/out/appendix/coverage_summary.csv",
+    "data_inventory_json": "/Users/g.bogans/Downloads/Appendix_A/out/artifacts/data_inventory.json",
+    "figure_index_csv": "/Users/g.bogans/Downloads/Appendix_A/out/appendix/figure_index.csv",
+    "renders_dir": "/Users/g.bogans/Downloads/Appendix_A/out/artifacts/renders"
+  },
+  "meta": {
+    "out_dir": "/Users/g.bogans/Downloads/Appendix_A/out",
+    "source_inventory": "/Users/g.bogans/Downloads/Appendix_A/out/artifacts/data_inventory.json",
+    "source_renders": "/Users/g.bogans/Downloads/Appendix_A/out/artifacts/renders"
+  },
+  "seed": {
+    "purpose": "Quantify whether adoption and attitudes reflect oracle-style use rather than inquiry-style use",
+    "source_pdf": "hai_ai_index_report_2025.pdf",
+    "style": "JEP short empirical",
+    "theme": "AI as oracle vs inquiry"
+  },
+  "summary": {
+    "bucket_counts": {
+      "economy": 3,
+      "industry": 7,
+      "other": 28,
+      "policy": 2,
+      "public opinion": 7,
+      "rd": 18
+    },
+    "chart_type_counts": {
+      "unknown": 65
+    },
+    "object_count": 65,
+    "render_mode_counts": {
+      "none": 7,
+      "vector": 58
+    },
+    "status_counts": {
+      "ok": 7,
+      "unusable": 58
+    },
+    "with_bbox": 65,
+    "with_series": 0
+  }
+}

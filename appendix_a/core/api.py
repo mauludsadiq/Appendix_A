@@ -139,34 +139,29 @@ class TableObject:
     n_cols: int = 0
     cells: List[TableCell] = field(default_factory=list)
     render_path: Optional[str] = None
+@dataclass
 class FigureObject:
     object_id: str
     kind: str  # figure|table
     label: str
     caption: str
     page_index: int
-    caption_bbox: Optional[BBox]
-
+    caption_bbox: Optional[BBox] = None
     chart_bbox: Optional[BBox] = None
-    render_mode: RenderMode = "none"
-    chart_type: ChartType = "unknown"
-    chart_type_rule: Optional[str] = None
 
-    rendered_image_path: Optional[str] = None
+    render_mode: Optional[str] = None  # vector|raster|none
+    chart_type: Optional[str] = None   # bar|stacked_bar|line_vector|scatter|unknown
+    units: Optional[Units] = None
 
     x_ticks: List[Tick] = field(default_factory=list)
     y_ticks: List[Tick] = field(default_factory=list)
     y_mapping: Optional[AxisMapping] = None
-
-    units: Optional[Units] = None
-    units_rule: Optional[str] = None
 
     series: List[ExtractedSeries] = field(default_factory=list)
 
     table_data: Optional[Dict[str, Any]] = None
 
     checks: FigureChecks = field(default_factory=FigureChecks)
-
 
 @dataclass
 @dataclass
